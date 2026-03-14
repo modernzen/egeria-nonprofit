@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+.env
+egeria_audit.log
+dist/
+.mf/

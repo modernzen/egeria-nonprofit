@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Egeria — The Observatory</title>
+  <meta name="description" content="Watch Egeria's AI agents discover research, draft policy, and build community — in real time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="ambient">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-mark">
+          <div class="logo-ring"></div>
+          <span class="logo-icon">🌿</span>
+        </div>
+        <div class="logo-text">
+          <h1>Egeria</h1>
+          <span class="logo-subtitle">The Observatory</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-btn active" data-view="stream">Activity Stream</button>
+        <button class="nav-btn" data-view="agents">Agents</button>
+        <button class="nav-btn" data-view="research">Research</button>
+        <a href="https://donate.stripe.com" class="donate-btn" target="_blank" rel="noopener">Support Our Work</a>
+      </nav>
+      <div class="system-pulse">
+        <div class="pulse-dot"></div>
+        <span class="pulse-label">System Active</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Agent Status Bar -->
+  <section class="agent-bar">
+    <div class="agent-bar-inner">
+      <div class="agent-chip" data-agent="orchestrator">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">🧠</span>
+        <span class="chip-name">Orchestrator</span>
+        <span class="chip-state">idle</span>
+      </div>
+      <div class="agent-chip" data-agent="research">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">🔬</span>
+        <span class="chip-name">Research</span>
+        <span class="chip-state">idle</span>
+      </div>
+      <div class="agent-chip" data-agent="policy">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">📜</span>
+        <span class="chip-name">Policy</span>
+        <span class="chip-state">idle</span>
+      </div>
+      <div class="agent-chip" data-agent="fundraising">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">💚</span>
+        <span class="chip-name">Fundraising</span>
+        <span class="chip-state">idle</span>
+      </div>
+      <div class="agent-chip" data-agent="events">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">✨</span>
+        <span class="chip-name">Events</span>
+        <span class="chip-state">idle</span>
+      </div>
+      <div class="agent-chip" data-agent="comms">
+        <div class="chip-indicator"></div>
+        <span class="chip-icon">📡</span>
+        <span class="chip-name">Comms</span>
+        <span class="chip-state">idle</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Activity Stream View -->
+    <section class="view view-stream active" id="view-stream">
+      <div class="stream-header">
+        <h2>Activity Stream</h2>
+        <p class="stream-subtitle">A living narrative of Egeria's agents at work</p>
+        <div class="stream-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="research">Research</button>
+          <button class="filter-btn" data-filter="policy">Policy</button>
+          <button class="filter-btn" data-filter="fundraising">Fundraising</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+          <button class="filter-btn" data-filter="comms">Comms</button>
+        </div>
+      </div>
+
+      <div class="stream-container" id="activity-stream">
+        <!-- Activities are injected here -->
+        <div class="stream-loading" id="stream-loading">
+          <div class="loading-orb">
+            <div class="loading-ring"></div>
+            <span>🌿</span>
+          </div>
+          <p>Connecting to the Observatory...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agents View -->
+    <section class="view view-agents" id="view-agents">
+      <h2>Agent Observatory</h2>
+      <p class="view-subtitle">Meet the agents powering Egeria's mission</p>
+      <div class="agents-grid" id="agents-grid">
+        <!-- Agent cards injected here -->
+      </div>
+    </section>
+
+    <!-- Research View -->
+    <section class="view view-research" id="view-research">
+      <h2>Research Library</h2>
+      <p class="view-subtitle">Papers discovered and curated by our research agent</p>
+      <div class="research-list" id="research-list">
+        <!-- Papers injected here -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Egeria Nonprofit &mdash; AI &amp; Human Alignment Research</p>
+      <p class="footer-fiscal">Fiscally sponsored by <strong>Granite City Foundation</strong></p>
+      <p class="footer-meta">This observatory shows a real-time narrative of our autonomous agents' work.</p>
+    </div>
+  </footer>
+
+  <script src="/js/stream.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

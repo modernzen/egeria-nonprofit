@@ -1,0 +1,32 @@
+{
+  "total": 2,
+  "data": [
+    {
+      "paperId": "abc123def456",
+      "title": "Scalable Oversight of AI Systems via Debate",
+      "abstract": "We propose debate as a scalable method for AI oversight, where two AI systems argue opposing sides.",
+      "authors": [
+        {"authorId": "1", "name": "David Brown"},
+        {"authorId": "2", "name": "Eve Davis"}
+      ],
+      "url": "https://www.semanticscholar.org/paper/abc123def456",
+      "year": 2024,
+      "citationCount": 42,
+      "fieldsOfStudy": ["Computer Science"],
+      "externalIds": {"ArXiv": "2401.11111", "DOI": "10.1234/debate2024"}
+    },
+    {
+      "paperId": "xyz789ghi012",
+      "title": "Mechanistic Interpretability in Transformer Models",
+      "abstract": "We develop methods for understanding the internal computations of transformer models.",
+      "authors": [
+        {"authorId": "3", "name": "Frank Miller"}
+      ],
+      "url": "https://www.semanticscholar.org/paper/xyz789ghi012",
+      "year": 2024,
+      "citationCount": 87,
+      "fieldsOfStudy": ["Computer Science", "Artificial Intelligence"],
+      "externalIds": {"ArXiv": "2401.22222"}
+    }
+  ]
+}

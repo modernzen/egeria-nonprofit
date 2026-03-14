@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ArXiv Query: search_query=all:RLHF alignment</title>
+  <entry>
+    <id>http://arxiv.org/abs/2401.12345v1</id>
+    <title>Reinforcement Learning from Human Feedback: A Survey of Alignment Techniques</title>
+    <summary>We survey recent advances in RLHF as applied to large language model alignment, covering reward modeling, policy optimization, and evaluation methodologies.</summary>
+    <author><name>Alice Smith</name></author>
+    <author><name>Bob Johnson</name></author>
+    <published>2024-01-15T00:00:00Z</published>
+    <category term="cs.AI"/>
+    <category term="cs.LG"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.67890v1</id>
+    <title>Constitutional AI: Harmlessness from AI Feedback</title>
+    <summary>We present a method for training AI systems to be helpful, harmless, and honest using AI-generated feedback.</summary>
+    <author><name>Carol Williams</name></author>
+    <published>2024-01-10T00:00:00Z</published>
+    <category term="cs.AI"/>
+    <category term="cs.CL"/>
+  </entry>
+</feed>

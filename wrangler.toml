@@ -1,0 +1,13 @@
+name = "egeria-nonprofit"
+compatibility_date = "2025-12-01"
+pages_build_output_dir = "public"
+
+# D1 SQLite database
+[[d1_databases]]
+binding = "DB"
+database_name = "egeria-db"
+database_id = ""  # Set after `wrangler d1 create egeria-db`
+migrations_dir = "d1/migrations"
+
+[vars]
+ENVIRONMENT = "production"

@@ -1,0 +1,22 @@
+{
+  "id": "plink_1OTest123456",
+  "object": "payment_link",
+  "active": true,
+  "url": "https://donate.stripe.com/test_abc123",
+  "currency": "usd",
+  "line_items": {
+    "data": [
+      {
+        "description": "Donation to Egeria Nonprofit via Granite City Foundation",
+        "amount_total": 5000,
+        "currency": "usd"
+      }
+    ]
+  },
+  "metadata": {
+    "organization": "Egeria Nonprofit",
+    "fiscal_sponsor": "Granite City Foundation",
+    "campaign": "general"
+  },
+  "created": 1710000000
+}

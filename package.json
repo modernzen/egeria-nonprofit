@@ -1,0 +1,19 @@
+{
+  "name": "egeria-nonprofit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public --d1 DB",
+    "deploy": "wrangler pages deploy public",
+    "db:migrate": "wrangler d1 migrations apply egeria-db",
+    "db:migrate:local": "wrangler d1 migrations apply egeria-db --local"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.7",
+    "wrangler": "^4.0"
+  }
+}
